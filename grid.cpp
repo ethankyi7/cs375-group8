@@ -23,6 +23,7 @@ void generateGrid(int grid[][MAX_SIZE], int rows, int cols, double density, Posi
         grid[randomRow][randomCol] = 1;
         obstaclesPlaced++;
     }  
+}
 
 // check to make sure there exists a path between start and target by running bfs
 bool generateValidGrid(int grid[][MAX_SIZE], int rows, int cols, double density, Position start, Position goal) {    
