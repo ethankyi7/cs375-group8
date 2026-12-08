@@ -4,7 +4,7 @@
 
 using namespace std;
 
-const int MAX_SIZE = 500;
+const int MAX_SIZE = 1000;
 const int INF = MAX_SIZE * MAX_SIZE + 1;
 
 struct Position {
@@ -20,6 +20,10 @@ struct Result {
     bool pathFound = false;
 };
 
-Result bfs(int grid[][MAX_SIZE], int rows, int cols, Position start, Position goal);
+enum { FREE = 0, WALL = 1, DISCOVERED = 2, VISITED = 3 };
+
+Result bfs(int grid[][MAX_SIZE], int rows, int cols, Position start, Position goal, int vis[][MAX_SIZE]=nullptr);
+Result dijkstra(int grid[][MAX_SIZE], int rows, int cols, Position start, Position goal, int vis[][MAX_SIZE]=nullptr);
+Result astar(int grid[][MAX_SIZE], int rows, int cols, Position start, Position goal, int vis[][MAX_SIZE]=nullptr);
 
 #endif
